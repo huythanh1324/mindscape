@@ -1,0 +1,11 @@
+{
+  "name": "mindscape",
+  "owner": { "name": "huythanh1324" },
+  "plugins": [
+    {
+      "name": "mindscape",
+      "source": "./",
+      "description": "Your own wallpaper or a living mountain lake behind Claude, with a focus timer, tasks, sounds and a YouTube playlist."
+    }
+  ]
+}

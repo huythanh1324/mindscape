@@ -1,0 +1,13 @@
+{
+  "name": "mindscape",
+  "version": "0.26.1",
+  "description": "Your own wallpaper or a living mountain lake behind Claude, with a focus timer, tasks, sounds and a YouTube playlist. Open it with /mindscape.",
+  "types": "./types/index.d.ts",
+  "network": {
+    "hosts": [
+      "api.open-meteo.com",
+      "get.geojs.io",
+      "www.youtube.com"
+    ]
+  }
+}
